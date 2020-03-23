@@ -3,6 +3,7 @@
 ## 프로젝트 관련
 
 [Ground Rule](./Ground-Rule)
+[요구사항 기술서](https://docs.google.com/spreadsheets/d/1Yn8RDYSVDRMUmXfFbH8pSAcdoRMlgGTdSFygy8IQ7N0/edit#gid=0)
 
 ## 스크럼
 
