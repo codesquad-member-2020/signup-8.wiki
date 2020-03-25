@@ -30,5 +30,6 @@ userId=test&password=&name=%ED%85%8C%EC%8A%A4%ED%84%B0&birthday=2020&gender=fema
 ```http
 userId=test&pasword=&name=%ED%85%8C%EC%8A%A4%ED%84%B0&birthday=2020-03-10&gender=female&email=tester%40sample.com&phoneNumber=010-1111-2222&interest=ski%2C+game&agreement=true
 ```
-→ (1) save 할 때, Exception을 잡아서 FailedJoinUserException 로 처리
+해결방안 2가지 <br>
+→ (1) save 할 때, Exception을 잡아서 FailedJoinUserException 로 처리 <br>
 → (2) save 할 때 발생하는 DbActionExecutionException 을 바로 잡아서 처리
