@@ -36,7 +36,7 @@ private boolean agreement
 
 로그인 : POST /user/login
 
-로그인한 사용자의 개인 정보 조회 : GET /users/id
+로그인한 사용자의 개인 정보 조회 : GET /users/{userId}
 
 
 
