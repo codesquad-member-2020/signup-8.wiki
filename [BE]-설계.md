@@ -34,7 +34,7 @@ private boolean agreement
 
 로그인 폼 : GET /user/login/form
 
-로그인 : GET /user/login
+로그인 : POST /user/login
 
 로그인한 사용자의 개인 정보 조회 : GET /users/id
 
